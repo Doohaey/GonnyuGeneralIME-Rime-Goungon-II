@@ -2,7 +2,7 @@
 schema:
   schema_id: konny_goungon_II
   name: 赣语－高安（二式·组合式）
-  version: "1.4.1"
+  version: "1.4.3"
   dependencies:
     - konny_goungon_II_nowenbai
     - konny_goungon_II_gan
@@ -112,10 +112,9 @@ speller:
     - derive/^Gcang$/Ftshang/
     - derive/^Gcat$/Ftshat/
     - derive/^Gcau$/Ftshau/
+    - derive/^Gce$/Ftsher/
     - derive/^Gcei$/Ftsheri/
     - derive/^Gcen$/Ftshern/
-    - derive/^Gceo$/Ftsheo/
-    - derive/^Gceon$/Ftsheon/
     - derive/^Gcet$/Ftshert/
     - derive/^Gco$/Ftsho/
     - derive/^Gcoi$/Ftshoi/
@@ -143,8 +142,6 @@ speller:
     - derive/^Gde$/Fter/
     - derive/^Gdei$/Fteri/
     - derive/^Gden$/Ftern/
-    - derive/^Gdeo$/Fteo/
-    - derive/^Gdeon$/Fteon/
     - derive/^Gdet$/Ftert/
     - derive/^Gdeu$/Fteru/
     - derive/^Gdi$/Fti/
@@ -168,17 +165,14 @@ speller:
     - derive/^Gdên$/Ften/
     - derive/^Gdêt$/Ftet/
     - derive/^Gdêu$/Fteu/
-    - derive/^Ge$/Fer/
     - derive/^Gen$/Fern/
     - derive/^Geo$/Feo/
-    - derive/^Geon$/Feon/
     - derive/^Get$/Fert/
     - derive/^Gfa$/Ffa/
     - derive/^Gfai$/Ffai/
     - derive/^Gfan$/Ffan/
     - derive/^Gfat$/Ffat/
     - derive/^Gfen$/Ffern/
-    - derive/^Gfeon$/Ffeon/
     - derive/^Gfet$/Ffert/
     - derive/^Gfi$/Ffi/
     - derive/^Gfo$/Ffo/
@@ -232,8 +226,7 @@ speller:
     - derive/^Ghat$/Fhat/
     - derive/^Ghau$/Fhau/
     - derive/^Ghe$/Fher/
-    - derive/^Gheo$/Fheo/
-    - derive/^Gheon$/Fheon/
+    - derive/^Ghen$/Fhern/
     - derive/^Ghet$/Fhert/
     - derive/^Ghiak$/Fhiah/
     - derive/^Ghiê$/Fhie/
@@ -303,7 +296,6 @@ speller:
     - derive/^Glau$/Flau/
     - derive/^Glei$/Fleri/
     - derive/^Glen$/Flern/
-    - derive/^Gleon$/Fleon/
     - derive/^Glet$/Flert/
     - derive/^Gli$/Fli/
     - derive/^Gliang$/Fliang/
@@ -428,9 +420,9 @@ speller:
     - derive/^Gsang$/Fsang/
     - derive/^Gsat$/Fsat/
     - derive/^Gsau$/Fsau/
+    - derive/^Gse$/Fser/
     - derive/^Gsei$/Fseri/
     - derive/^Gsen$/Fsern/
-    - derive/^Gseo$/Fseo/
     - derive/^Gset$/Fsert/
     - derive/^Gseu$/Fseru/
     - derive/^Gso$/Fso/
@@ -456,10 +448,9 @@ speller:
     - derive/^Gtang$/Fthang/
     - derive/^Gtat$/Fthat/
     - derive/^Gtau$/Fthau/
+    - derive/^Gte$/Fther/
     - derive/^Gtei$/Ftheri/
     - derive/^Gten$/Fthern/
-    - derive/^Gteo$/Ftheo/
-    - derive/^Gteon$/Ftheon/
     - derive/^Gtet$/Fthert/
     - derive/^Gteu$/Ftheru/
     - derive/^Gti$/Fthi/
@@ -489,7 +480,6 @@ speller:
     - derive/^Gwan$/Fwan/
     - derive/^Gwang$/Fwang/
     - derive/^Gwat$/Fwat/
-    - derive/^Gweon$/Fweon/
     - derive/^Gwi$/Fwi/
     - derive/^Gwo$/Fwo/
     - derive/^Gwong$/Fwong/
@@ -529,7 +519,6 @@ speller:
     - derive/^Gyiu$/Fju/
     - derive/^Gyiuk$/Fjuh/
     - derive/^Gyok$/Fjoh/
-    - derive/^Gyon$/Fjon/
     - derive/^Gyong$/Fjong/
     - derive/^Gyung$/Fjung/
     - derive/^Gyuon$/Fyon/
@@ -548,8 +537,6 @@ speller:
     - derive/^Gze$/Ftser/
     - derive/^Gzei$/Ftseri/
     - derive/^Gzen$/Ftsern/
-    - derive/^Gzeo$/Ftseo/
-    - derive/^Gzeon$/Ftseon/
     - derive/^Gzet$/Ftsert/
     - derive/^Gzo$/Ftso/
     - derive/^Gzoi$/Ftsoi/
@@ -560,7 +547,7 @@ speller:
     - derive/^Gzou$/Ftsou/
     - derive/^Gzu$/Ftsu/
     - derive/^Gzuei$/Ftsueri/
-    - derive/^Gzueon$/Ftsueon/
+    - derive/^Gzuen$/Ftsuern/
     - derive/^Gzung$/Ftsung/
     - derive/^Gzuon$/Ftsuon/
     - derive/^Gzên$/Ftsen/
