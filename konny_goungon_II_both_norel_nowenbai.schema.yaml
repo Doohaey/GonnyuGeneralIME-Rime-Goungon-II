@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_goungon_II_both_norel_nowenbai
   name: goungon
-  version: "1.4.3"
+  version: "1.4.5"
 translator:
   dictionary: gannyu_goungon
   prism: konny_goungon_II_nowenbai

@@ -12,137 +12,137 @@
     },
     {
       "path": "gannyu_goungon.dict.yaml",
-      "sha256": "a7a08e346c0cf2fb8481baa6c1c9e7d080a35777cbce03661bbc8db81f6fd1c0",
+      "sha256": "7da42a0ef983bd4d4e2233d3904f80df5b273289d4e9baecd792e30f63da49aa",
       "size": 211042
     },
     {
       "path": "gannyu_goungon_new_rel.dict.yaml",
-      "sha256": "a39138443218b20594b846e6c2a65bc42d02237ed81a68ff3dc646203ddd760d",
+      "sha256": "6675f71ff0b37bb0ee87b805753b2c570e527dfba94ba97f1b4b06e2c222520e",
       "size": 211050
     },
     {
       "path": "gannyu_goungon_old_rel.dict.yaml",
-      "sha256": "8089782408093abe05fadb5a80bc80e3665ff37b78692500a1f7ded4047f8af2",
+      "sha256": "90f68ec9a8ce49b6b21a0b8f8fd080b8b081f5a4a2ad5e9a172e1c4190c63ffa",
       "size": 211050
     },
     {
       "path": "konny_goungon_II.schema.yaml",
-      "sha256": "4dcccf6385ab9a0cbd0bfd63a61adb4c130158f56f9107d7a6fcb4750ca1f968",
+      "sha256": "dae9dac11a90e6e96843427974596fe82179e42c56a7d756cd80a98c9473c31b",
       "size": 15619
     },
     {
       "path": "konny_goungon_II_both_norel.schema.yaml",
-      "sha256": "080132f5a5f5316effd5d8c542ed46c93badbd3e4be434763f02759b47372959",
+      "sha256": "62fca886ae451c05dd3d8ea218955c6f7a887a5ddaed6e26f4bfeac7dcc63c66",
       "size": 14316
     },
     {
       "path": "konny_goungon_II_both_norel_gan.schema.yaml",
-      "sha256": "482a7cc0ba7ba682181642b26eab906e8693d358b8cd12c2382d54c0f63a425a",
+      "sha256": "f2a80c5fe888987850cc17dd16ded0a29d749da09c64106c62efd0ca1bf41f39",
       "size": 14346
     },
     {
       "path": "konny_goungon_II_both_norel_gan_nowenbai.schema.yaml",
-      "sha256": "83c532d9b169aec778cdc830651731336f8e7c3399980f23f82d32a67e76fcd8",
+      "sha256": "0e76f42d65cd9c507b1ee878513153f9086fc48d8f122694bf24f124658584d2",
       "size": 14365
     },
     {
       "path": "konny_goungon_II_both_norel_nowenbai.schema.yaml",
-      "sha256": "b4f238299bcc0725f9bfa5fd2c8b7fe6bc282898b9da3bebaed6b1cf90598dcb",
+      "sha256": "231a001a9fef1f359d6e211b0fd8221b07fd1ce3b4261cf52e792f7f58d00972",
       "size": 14335
     },
     {
       "path": "konny_goungon_II_gan.schema.yaml",
-      "sha256": "597ebfeceb132eb2830d36e1fb63c33f160eea0956001aed10844bf0428f865c",
+      "sha256": "9cc34f13dc924671f8b4d15bde0bec2eca2b4fafa98794c8a350fa958ea6f055",
       "size": 13249
     },
     {
       "path": "konny_goungon_II_gan_nowenbai.schema.yaml",
-      "sha256": "6500ee58d0c1cdf6fc219b0d8be515b2a70d8343bdb359f1c83a9f26fda89ed6",
+      "sha256": "318227beac3f799ee4a715ae120604afbef20805e77d485775164e96b817691c",
       "size": 13268
     },
     {
       "path": "konny_goungon_II_new_norel.schema.yaml",
-      "sha256": "286a641f053b028abf6a880c866a3da3242180253f5e85ac342779286a39b7f0",
+      "sha256": "dc695d9e8d7b9460702e8216a77417e6f28ea07b63451ed41f0ea0f17da1afec",
       "size": 14330
     },
     {
       "path": "konny_goungon_II_new_norel_gan.schema.yaml",
-      "sha256": "104f5fffa4c5d7d15d2607a4a49806e6d4f96f9c8d677e37d31642908ab93280",
+      "sha256": "38eafe1983c0ef1949ce5d45ddc949d59eda7b045aeeeb3a0dd9311aacb90826",
       "size": 14360
     },
     {
       "path": "konny_goungon_II_new_norel_gan_nowenbai.schema.yaml",
-      "sha256": "85efbbb0dd40d20045d86ca7c2aeaf3ab47c5b7f000b00864a72e68b70a13854",
+      "sha256": "e6ec3c153eda2550b1d0979ba3983696be9fedfe891c4e2856a34b49c72be888",
       "size": 14379
     },
     {
       "path": "konny_goungon_II_new_norel_nowenbai.schema.yaml",
-      "sha256": "b6c243b3c349c535efdd3695c27fb829a9277e46d5df7cbdcf967c520cf75039",
+      "sha256": "987f2f67b8b436564fd294c05b3baa26f145f725843bf26913c55fc257c985b5",
       "size": 14349
     },
     {
       "path": "konny_goungon_II_new_rel.schema.yaml",
-      "sha256": "75541539831bd9608a2207a454fad322706f1484c257f28de5880936ae9a4f7b",
+      "sha256": "b09401ae94550b260e5f837f151fc4d7f2bc0218b9b883bbc15e57703f4ba56e",
       "size": 13251
     },
     {
       "path": "konny_goungon_II_new_rel_gan.schema.yaml",
-      "sha256": "419ddbb11dc6350f5f0ccaf7b4d1930ab79be613d9e478c2d3b8d7c05fba6163",
+      "sha256": "3dafb7a19a8e7df004f65a2716753b8d500ca8df2d87894fbe36fa91df2b66f5",
       "size": 13281
     },
     {
       "path": "konny_goungon_II_new_rel_gan_nowenbai.schema.yaml",
-      "sha256": "3390762e989b3e35a7aabc367a7036dfff3124fb597280b78655d2a2cda81ad7",
+      "sha256": "96315e4fabeae26fb230858c7d65432437169925cc60c441ee2f337623678e50",
       "size": 13300
     },
     {
       "path": "konny_goungon_II_new_rel_nowenbai.schema.yaml",
-      "sha256": "f4d97a6dfbda0c095fda9afd0595f409837adf6f7dc1bf1270122490e89b6c52",
+      "sha256": "88a42585488e997e27508929e936f3339470f8f2da33e10fe1f4b9a22cf50c61",
       "size": 13270
     },
     {
       "path": "konny_goungon_II_nowenbai.schema.yaml",
-      "sha256": "3b5f73c8bff0176f733e05177b88a9647c879d279fbbb62dbf1aeb4a0367927f",
+      "sha256": "e70b608be7b21c037ed8243cbcbfd1d6de39904934041b8eb2175f2d5c669418",
       "size": 13238
     },
     {
       "path": "konny_goungon_II_old_norel.schema.yaml",
-      "sha256": "aeb7a34533af101d4b7bde7668fef10b82da9b7c4eba9024ad5d3051e77612d5",
+      "sha256": "51df027b195551eb56a6575d2c2d066e93f73affa628a63a7883f55396fd9ced",
       "size": 14330
     },
     {
       "path": "konny_goungon_II_old_norel_gan.schema.yaml",
-      "sha256": "41676a48538613cb9dd1762ab3989fce3f1c564848abe4c0484ebbb217ee8575",
+      "sha256": "4cc61355fd76d1cbb702206f15ad4902055423a7e59164ac5f2d9a1157bef72b",
       "size": 14360
     },
     {
       "path": "konny_goungon_II_old_norel_gan_nowenbai.schema.yaml",
-      "sha256": "ef13eb22821a4c3d19d5e89bb481fe3b7da3834c3b6f932526ed824b87c6aa7a",
+      "sha256": "16e330470bdc03c57f23d67c43eeab18e8437816dd3932f9dd96fa400c70077a",
       "size": 14379
     },
     {
       "path": "konny_goungon_II_old_norel_nowenbai.schema.yaml",
-      "sha256": "0d3eaf98d6921871ee0befa39c3de262fc9d9bc052283474e45111b1a3b496e0",
+      "sha256": "e6167c490507eac51d5164c4d508524df4d05318ce3c12e95780fa31ab71dd77",
       "size": 14349
     },
     {
       "path": "konny_goungon_II_old_rel.schema.yaml",
-      "sha256": "6ad8f2ae1bd70d8a4bb1f2726e71c5e9cf88bc7efa2186f61a59ef891176eb52",
+      "sha256": "afdbddc635636c80e674464953bbb64048ec976830283b071e9c034fa43c81bc",
       "size": 13251
     },
     {
       "path": "konny_goungon_II_old_rel_gan.schema.yaml",
-      "sha256": "701eaead947f3803c0af76227028481d8888159881a20ee5d220fe9ca36588cd",
+      "sha256": "439232202aeecda5a897359d732906012dee6ea85a46493e01bea89dcee9e6cb",
       "size": 13281
     },
     {
       "path": "konny_goungon_II_old_rel_gan_nowenbai.schema.yaml",
-      "sha256": "2cee64197add134253a7c7e52c74af042f092a2fc3bd435e3a1922377599c17f",
+      "sha256": "7aacd8668a1d4ff25aa8a2e4aad82c5fa90d72ea8244d25cfb608d3335b4857a",
       "size": 13300
     },
     {
       "path": "konny_goungon_II_old_rel_nowenbai.schema.yaml",
-      "sha256": "a833cbf0a16c6b716803fe0a9e2c01413c47cf9f5ef3fb99c64f3cfbe61438b7",
+      "sha256": "6026ac9aff04216dcbf8085019e4a02da95fd7d4158b89a803350543061d7bdd",
       "size": 13270
     },
     {
@@ -162,62 +162,62 @@
     },
     {
       "path": "lua/gannyu_goungon_annotations.bin",
-      "sha256": "58a81e8b5ad4156373bce30825ba6a33ce26b0546c4bf2503ab052fdd58e4803",
+      "sha256": "6c04e65e3d3df80edc4078aecac589af45387085c1e34b980dc7d8b293c10cf0",
       "size": 119374
     },
     {
       "path": "lua/gannyu_goungon_both_norel_annotations.bin",
-      "sha256": "3aa5e0e75d1e82cbf58fc1210c68a8492a5344e7acf0ac5c9b8d00aff154f5db",
+      "sha256": "be30b578bfc7bea983f0cd5ba6b5f0c786f9217c0c1b9bd464a76f454635e5a6",
       "size": 110824
     },
     {
       "path": "lua/gannyu_goungon_both_norel_data.lua",
-      "sha256": "8b59b32d9e2fdaf6c4232bb02a4646ac9c4ca98b4fad3fead7a293de26e7f3e2",
+      "sha256": "acec755b8e673f510422820a45bfed46b8a24cb172a74cc5ba0d49d6750d1e60",
       "size": 134678
     },
     {
       "path": "lua/gannyu_goungon_data.lua",
-      "sha256": "02f3848ade7cb17f3edd112a420bf2ccdc6cd0c08d971ba4cdc3b72eeb952ca6",
+      "sha256": "e04a2d76e8bdaa496c3e00b6e7bc05d5dd6f3840492493c7d418142187e0247c",
       "size": 138653
     },
     {
       "path": "lua/gannyu_goungon_new_norel_annotations.bin",
-      "sha256": "65cbe1f7d0f71a2ec561b38a51671b5ec61d38f1f5f55d0fbaca0d4b084a948a",
+      "sha256": "151d9d766c34e02c30b423ba0a02a532f50721065b2999919d602d3b790279b8",
       "size": 110823
     },
     {
       "path": "lua/gannyu_goungon_new_norel_data.lua",
-      "sha256": "ba46c4be253ea5084721a931a98020c6444466b0ff2a6401e540756c1068ae95",
+      "sha256": "25f397be0fbe5f9a708dca3d017e07ef6c4f0dd3bc03a7b069aaf5bcdacc95d6",
       "size": 134677
     },
     {
       "path": "lua/gannyu_goungon_new_rel_annotations.bin",
-      "sha256": "62e5f7ad522653c513d382bf07e8ff337a4fac55a483c31930f6cc73453f8f1b",
+      "sha256": "e20fc1662f8156d56156ceb34bfcaf9d4e3ef72f594c442473cd3eea827434e5",
       "size": 119382
     },
     {
       "path": "lua/gannyu_goungon_new_rel_data.lua",
-      "sha256": "f04a8894f793bdbba0137a47d4355b30ba75034198a6c669ae196240bcc6641d",
+      "sha256": "8d4bfb9d8b6411a637e4396f793f73bd90f6d4eaf788ed631e43472353849f6f",
       "size": 138661
     },
     {
       "path": "lua/gannyu_goungon_old_norel_annotations.bin",
-      "sha256": "d3fd04ce64046dceb1815edf7a209ea74975d51d12776da229107e30c184ec8e",
+      "sha256": "0c1fd06c23f56a654d61b02f31543b36dadd3c75edf42dc5d428eae2098effe7",
       "size": 110823
     },
     {
       "path": "lua/gannyu_goungon_old_norel_data.lua",
-      "sha256": "8ead3dc4707986a43bdadaaad4474884a814f363a0307ff05569c66ebabf3e4e",
+      "sha256": "243062bd4f80d76bae648e2e314fb89ad8f68f3f1f0f2a31ad3835f0d955e871",
       "size": 134677
     },
     {
       "path": "lua/gannyu_goungon_old_rel_annotations.bin",
-      "sha256": "4e7d46f73922487981709f32b39d997f7c8bab7a5d981eeb74f2f624a6750e97",
+      "sha256": "e2419027eef1dd40e6404261de794a5f0ab6f66a099d71babf755363d58cbd38",
       "size": 119382
     },
     {
       "path": "lua/gannyu_goungon_old_rel_data.lua",
-      "sha256": "e8efc29c780742b6b65eafb0248c96fab88199223b9feb145b71003db271dc85",
+      "sha256": "61107422fee69d474c7fb87cd009038728a12ed0c44064c10659e4ef1baf313b",
       "size": 138661
     },
     {
@@ -242,11 +242,11 @@
     },
     {
       "path": "lua/konny_goungon_scheme2.lua",
-      "sha256": "3a4ed238bf7b20209d2d441f9be711ded0ed0dd48eb82b0a45a993cae28747e5",
+      "sha256": "a3babb1fbee77e1e0bcede99ccdc0a1813ab0b81866f409f015301c7258ea94b",
       "size": 10619
     }
   ],
-  "product_version": "1.4.3",
+  "product_version": "1.4.5",
   "regions": [
     {
       "id": "goungon",
@@ -254,5 +254,5 @@
       "schema_id": "konny_goungon_II"
     }
   ],
-  "schema_version": "1.4.3"
+  "schema_version": "1.4.5"
 }
